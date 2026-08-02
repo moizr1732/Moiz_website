@@ -1,0 +1,9 @@
+{
+  "name": "moiz-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Moiz Ur Rehman personal portfolio site with an integrated AI agent (Vercel serverless function).",
+  "engines": {
+    "node": ">=18"
+  }
+}

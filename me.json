@@ -1,0 +1,76 @@
+{
+  "name": "Moiz Ur Rehman",
+  "role": "AI Engineer — Machine Learning, Deep Learning, Computer Vision, AI Automation",
+  "location": "Pakistan",
+  "status": "Open to internships & AI roles",
+  "tagline": "Building intelligent AI products that solve real-world problems. Passionate about Machine Learning, Deep Learning, Computer Vision, AI Agents, and Automation.",
+  "about": "Based in Pakistan, currently building toward deeper AI expertise through hands-on learning, experimentation, and practical projects. Combines machine learning, data analysis, automation, and modern AI tooling. Enjoys transforming raw ideas into usable experiences — dashboards, predictive systems, intelligent automation, and AI-powered workflows.",
+  "education": [
+    {
+      "title": "Intermediate Computer Science (ICS)",
+      "detail": "Completed with strength in Computer Science, Mathematics, Physics, and English."
+    },
+    {
+      "title": "Artificial Intelligence • Machine Learning • Deep Learning • Computer Vision",
+      "detail": "Focused learning path centered on practical implementation, modern frameworks, and applied problem solving."
+    }
+  ],
+  "current_focus": "AI • ML • CV • DL • Agents",
+  "experience": [
+    {
+      "title": "Machine Learning Intern",
+      "org": "FlyRank",
+      "summary": "Explored applied machine learning and LLM fluency work while documenting experiments and technical learnings in GitHub. Built a content-refresh opportunity scoring model over Google Search Console data."
+    },
+    {
+      "title": "AI Automation Developer",
+      "org": "Independent & Learning Projects",
+      "summary": "Designed automation flows, analytics pipelines, and AI experiments that blend product thinking with technical execution."
+    },
+    {
+      "title": "Continuous Growth",
+      "org": "Current AI Learning Journey",
+      "summary": "Building depth in deep learning, computer vision, AI agents, and applied systems through consistent practice, including Andrew Ng's Deep Learning Specialization."
+    }
+  ],
+  "projects": [
+    {
+      "name": "AI Lead Generation System",
+      "summary": "An intelligent workflow that helps discover, qualify, and organize potential leads with AI-assisted automation.",
+      "tags": ["Python", "Automation", "OpenAI", "n8n"]
+    },
+    {
+      "name": "Customer Churn Prediction",
+      "summary": "A predictive modeling workflow to identify churn risk and support data-informed retention planning.",
+      "tags": ["ML", "Scikit-learn", "Python", "SQL"]
+    },
+    {
+      "name": "AI Music Generator",
+      "summary": "Exploration of generative concepts and creative experimentation around AI-driven music generation pipelines.",
+      "tags": ["Deep Learning", "Python", "Generative AI", "Audio"]
+    },
+    {
+      "name": "DataGPT",
+      "summary": "A data-focused assistant experience for turning structured questions into actionable insights and summaries.",
+      "tags": ["LLMs", "FastAPI", "Python", "Analytics"]
+    }
+  ],
+  "skills": {
+    "languages": ["Python", "SQL", "JavaScript"],
+    "ai": ["TensorFlow", "PyTorch", "Scikit-learn", "OpenAI API"],
+    "computer_vision": ["OpenCV", "Image Processing", "Vision Models"],
+    "automation": ["n8n", "FastAPI", "Docker", "Git", "Power BI", "Google Cloud"]
+  },
+  "focus_areas": [
+    "Machine Learning — predictive modeling and experimentation for real-world impact",
+    "Automation — workflows and intelligent processes that reduce friction and scale effort",
+    "Computer Vision — visual intelligence, perception systems, and image-based AI"
+  ],
+  "links": {
+    "github": "https://github.com/moizr1732",
+    "linkedin": "https://www.linkedin.com/in/moiz-ur-rehman-30m2007",
+    "email": "moizr1732@gmail.com",
+    "resume": "assets/resume.pdf",
+    "book_a_meeting": "https://cal.com/"
+  }
+}
