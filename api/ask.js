@@ -2,10 +2,10 @@
 //
 // Personal agent backend for Moiz's portfolio site (Vercel serverless function).
 // Receives a visitor question, injects Moiz's facts (me.json) + a system
-// prompt, calls the Claude API, and returns a short answer.
+// prompt, calls Groq's free API (Llama 3.3 70B), and returns a short answer.
 //
 // Setup required (Vercel dashboard -> Project -> Settings -> Environment Variables):
-//   ANTHROPIC_API_KEY = <your key>
+//   GROQ_API_KEY = <your key>   (free, no credit card, from console.groq.com)
 
 const me = require("../me.json");
 
@@ -89,8 +89,8 @@ module.exports = async (req, res) => {
     question = question.slice(0, 500);
   }
 
-  if (!process.env.ANTHROPIC_API_KEY) {
-    console.error("Missing ANTHROPIC_API_KEY environment variable.");
+  if (!process.env.GROQ_API_KEY) {
+    console.error("Missing GROQ_API_KEY environment variable.");
     res.status(500).json({
       error: "Server is not configured correctly. Please try again later.",
     });
@@ -101,18 +101,19 @@ module.exports = async (req, res) => {
   const timeout = setTimeout(() => controller.abort(), 9000); // 9s timeout (fits Vercel's default 10s function limit)
 
   try {
-    const response = await fetch("https://api.anthropic.com/v1/messages", {
+    const response = await fetch("https://api.groq.com/openai/v1/chat/completions", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
-        "x-api-key": process.env.ANTHROPIC_API_KEY,
-        "anthropic-version": "2023-06-01",
+        Authorization: `Bearer ${process.env.GROQ_API_KEY}`,
       },
       body: JSON.stringify({
-        model: "claude-haiku-4-5-20251001",
+        model: "llama-3.3-70b-versatile",
         max_tokens: 400,
-        system: SYSTEM_PROMPT,
-        messages: [{ role: "user", content: question }],
+        messages: [
+          { role: "system", content: SYSTEM_PROMPT },
+          { role: "user", content: question },
+        ],
       }),
       signal: controller.signal,
     });
@@ -121,7 +122,7 @@ module.exports = async (req, res) => {
 
     if (!response.ok) {
       const errText = await response.text();
-      console.error("Anthropic API error:", response.status, errText);
+      console.error("Groq API error:", response.status, errText);
       res.status(502).json({
         error: "The assistant is temporarily unavailable. Please try again.",
       });
@@ -129,8 +130,10 @@ module.exports = async (req, res) => {
     }
 
     const data = await response.json();
-    const textBlock = (data.content || []).find((b) => b.type === "text");
-    const answer = textBlock ? textBlock.text : "I couldn't generate a response — please try again.";
+    const answer =
+      data.choices && data.choices[0] && data.choices[0].message
+        ? data.choices[0].message.content
+        : "I couldn't generate a response — please try again.";
 
     res.status(200).json({ answer });
   } catch (err) {

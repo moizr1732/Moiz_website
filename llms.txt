@@ -1,0 +1,18 @@
+# Moiz Ur Rehman
+
+> AI/ML engineer building intelligent systems in machine learning, deep learning, computer vision, and automation.
+
+Moiz is an AI Engineer based in Pakistan, currently interning at FlyRank on applied machine learning work and building independent AI automation projects.
+
+## Site sections
+
+- [About](https://moiz-website-azure.vercel.app/#about): background and current focus areas
+- [Projects](https://moiz-website-azure.vercel.app/#projects): AI lead generation system, customer churn prediction, and other applied ML work
+- [Experience](https://moiz-website-azure.vercel.app/#experience): FlyRank internship and independent AI automation projects
+- [Education](https://moiz-website-azure.vercel.app/#education): computer science and AI/ML coursework
+- [Resume](https://moiz-website-azure.vercel.app/assets/resume.pdf): full CV
+- [Contact](https://moiz-website-azure.vercel.app/#contact): LinkedIn, GitHub, and email
+
+## Notes
+
+This site includes an "Ask about Moiz" chat widget that answers visitor questions using verified facts only. Do not use it to infer information beyond what it states.

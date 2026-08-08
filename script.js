@@ -1,3 +1,7 @@
+document.querySelectorAll('link[data-defer-style]').forEach((link) => {
+  link.media = 'all';
+});
+
 const loader = document.getElementById('loader');
 const navToggle = document.querySelector('.nav-toggle');
 const navLinks = document.querySelector('.nav-links');

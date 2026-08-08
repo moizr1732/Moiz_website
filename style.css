@@ -119,12 +119,12 @@ a {
   display: grid;
   place-items: center;
   z-index: 1000;
-  transition: opacity 0.6s ease, visibility 0.6s ease;
+  transition: opacity 0.6s ease;
 }
 
 .loader.hidden {
   opacity: 0;
-  visibility: hidden;
+  pointer-events: none;
 }
 
 .loader-ring {
@@ -673,6 +673,82 @@ a {
 .resume-card h2 {
   margin-bottom: 0.8rem;
   font-size: clamp(1.8rem, 3vw, 2.6rem);
+}
+
+.contact-form {
+  padding: 2rem;
+  margin-bottom: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+.contact-form-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.1rem;
+}
+
+.contact-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.contact-field label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.contact-field input,
+.contact-field textarea {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 0.8rem 1rem;
+  color: var(--text);
+  font-size: 0.95rem;
+  font-family: inherit;
+  resize: vertical;
+}
+
+.contact-field input:focus,
+.contact-field textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.contact-form-footer {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.contact-form-status {
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+.contact-form-status.contact-form-success {
+  color: var(--success);
+}
+
+.contact-form-status.contact-form-error {
+  color: #fca5a5;
+}
+
+@media (max-width: 640px) {
+  .contact-form {
+    padding: 1.4rem;
+  }
+
+  .contact-form-row {
+    grid-template-columns: 1fr;
+  }
 }
 
 .contact-grid {
