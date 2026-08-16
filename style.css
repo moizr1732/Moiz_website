@@ -977,6 +977,14 @@ a {
   margin-bottom: 0.75rem;
 }
 
+.project-image {
+  width: 100%;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  margin-bottom: 1rem;
+  display: block;
+}
+
 .metric-callout {
   display: flex;
   align-items: baseline;
