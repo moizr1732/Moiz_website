@@ -957,6 +957,48 @@ a {
   margin-top: 1rem;
 }
 
+.project-card--featured {
+  grid-column: 1 / -1;
+  border-color: rgba(99, 102, 241, 0.45);
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.1), rgba(255, 255, 255, 0.04));
+}
+
+.featured-badge {
+  display: inline-block;
+  align-self: flex-start;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  background: rgba(99, 102, 241, 0.18);
+  color: var(--accent);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  margin-bottom: 0.75rem;
+}
+
+.metric-callout {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  margin: 1rem 0;
+  padding: 0.85rem 1.1rem;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--border);
+}
+
+.metric-callout strong {
+  font-size: 1.8rem;
+  color: var(--accent);
+  line-height: 1;
+}
+
+.metric-callout span {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
 .timeline-grid {
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }

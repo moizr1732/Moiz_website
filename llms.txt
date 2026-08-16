@@ -7,7 +7,7 @@ Moiz is an AI Engineer based in Pakistan, currently interning at FlyRank on appl
 ## Site sections
 
 - [About](https://moiz-website-azure.vercel.app/#about): background and current focus areas
-- [Projects](https://moiz-website-azure.vercel.app/#projects): AI lead generation system, customer churn prediction, and other applied ML work
+- [Projects](https://moiz-website-azure.vercel.app/#projects): FlyRank ML internship capstone (content-refresh prediction model, 0.8246 grouped ROC-AUC — see https://flyrank-search-capstone.vercel.app/), AI lead generation system, customer churn prediction, and other applied ML work
 - [Experience](https://moiz-website-azure.vercel.app/#experience): FlyRank internship and independent AI automation projects
 - [Education](https://moiz-website-azure.vercel.app/#education): computer science and AI/ML coursework
 - [Resume](https://moiz-website-azure.vercel.app/assets/resume.pdf): full CV

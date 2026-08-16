@@ -7,12 +7,16 @@
   "about": "Based in Pakistan, currently building toward deeper AI expertise through hands-on learning, experimentation, and practical projects. Combines machine learning, data analysis, automation, and modern AI tooling. Enjoys transforming raw ideas into usable experiences — dashboards, predictive systems, intelligent automation, and AI-powered workflows.",
   "education": [
     {
+      "title": "Air University, Islamabad — PIAIC",
+      "detail": "Presidential Initiative for Artificial Intelligence and Computing (PIAIC) program at Air University, focused on Agentic AI and Robotics."
+    },
+    {
       "title": "Intermediate Computer Science (ICS)",
       "detail": "Completed with strength in Computer Science, Mathematics, Physics, and English."
     },
     {
-      "title": "Artificial Intelligence • Machine Learning • Deep Learning • Computer Vision",
-      "detail": "Focused learning path centered on practical implementation, modern frameworks, and applied problem solving."
+      "title": "Applied ML coursework",
+      "detail": "Andrew Ng's Deep Learning Specialization (Coursera) and Microsoft AZ-900 Azure Fundamentals, alongside the FlyRank internship."
     }
   ],
   "current_focus": "AI • ML • CV • DL • Agents",
@@ -35,24 +39,38 @@
   ],
   "projects": [
     {
+      "name": "Learning to Prioritize Content Refresh Opportunities",
+      "featured": true,
+      "summary": "FlyRank ML internship capstone. Trained a Random Forest classifier on 30,000 rows of anonymized Google Search Console data across 32 clients to flag pages worth refreshing. Headline result: 0.8246 grouped (client-level) ROC-AUC — the conservative, leakage-safe number. A non-grouped 0.8975 was also measured and is reported as the less conservative figure, not used as the headline, since related samples from the same client can appear across train and test in that split.",
+      "tags": ["Random Forest", "scikit-learn", "Python", "Next.js"],
+      "links": {
+        "live": "https://flyrank-search-capstone.vercel.app/",
+        "github": "https://github.com/moizr1732/flyrank-search-capstone"
+      }
+    },
+    {
       "name": "AI Lead Generation System",
       "summary": "An intelligent workflow that helps discover, qualify, and organize potential leads with AI-assisted automation.",
-      "tags": ["Python", "Automation", "OpenAI", "n8n"]
+      "tags": ["Python", "Automation", "OpenAI", "n8n"],
+      "links": { "github": "https://github.com/moizr1732" }
     },
     {
       "name": "Customer Churn Prediction",
       "summary": "A predictive modeling workflow to identify churn risk and support data-informed retention planning.",
-      "tags": ["ML", "Scikit-learn", "Python", "SQL"]
+      "tags": ["ML", "Scikit-learn", "Python", "SQL"],
+      "links": { "github": "https://github.com/moizr1732" }
     },
     {
       "name": "AI Music Generator",
       "summary": "Exploration of generative concepts and creative experimentation around AI-driven music generation pipelines.",
-      "tags": ["Deep Learning", "Python", "Generative AI", "Audio"]
+      "tags": ["Deep Learning", "Python", "Generative AI", "Audio"],
+      "links": { "github": "https://github.com/moizr1732" }
     },
     {
       "name": "DataGPT",
       "summary": "A data-focused assistant experience for turning structured questions into actionable insights and summaries.",
-      "tags": ["LLMs", "FastAPI", "Python", "Analytics"]
+      "tags": ["LLMs", "FastAPI", "Python", "Analytics"],
+      "links": { "github": "https://github.com/moizr1732" }
     }
   ],
   "skills": {
